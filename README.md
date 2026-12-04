@@ -1,7 +1,10 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=26&pause=1000&color=E8A33D&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Naveen+S;Final-year+CSE+%40+PES+University;AWS+Certified+Cloud+Practitioner;Cloud%2C+Distributed+Systems+%26+Applied+AI;First+Author%2C+IEEE+INDICON+2025;" alt="Typing SVG" />
-</div>
+<p align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=26&pause=1000&color=E8A33D&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Naveen+S;Final-year+CSE+%40+PES+University;AWS+Certified+Cloud+Practitioner;Cloud%2C+Distributed+Systems+%26+Applied+AI;First+Author%2C+IEEE+INDICON+2025;" alt="Typing SVG" />
+
+</p>
+</div>
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-E8A33D?style=for-the-badge&logo=vercel&logoColor=white)](https://www.nh44.dev/)
